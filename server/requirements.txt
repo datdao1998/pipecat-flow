@@ -1,0 +1,11 @@
+pipecat-ai[silero,openai,smallwebrtc]
+fastapi
+uvicorn
+python-dotenv
+httpx
+python-multipart
+
+# Dev dependencies
+pytest
+pytest-asyncio
+hypothesis

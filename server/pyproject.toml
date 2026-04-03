@@ -1,0 +1,25 @@
+[project]
+name = "voice-agent-server"
+version = "0.1.0"
+description = "Self-hosted voice agent system built on the Pipecat framework"
+requires-python = ">=3.10"
+dependencies = [
+    "pipecat-ai[silero,openai,smallwebrtc]",
+    "fastapi",
+    "uvicorn",
+    "python-dotenv",
+    "httpx",
+    "python-multipart",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+    "pytest-asyncio",
+    "hypothesis",
+    "httpx",
+]
+
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.backends._legacy:_Backend"
